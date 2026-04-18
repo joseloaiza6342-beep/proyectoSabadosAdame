@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motorepuestos El Desvare</title>
+
+  <link rel="shortcut icon" href="./img/iconomotos.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- TÍTULO -->
+  <div class="titulo-superior text-center">
+    <h1>TIENDA DE REPUESTOS MOTOREPUESTOS EL DESVARE</h1>
+    <p>Calidad y estilo a tu alcance</p>
+  </div>
+
+  <!-- CARRITO -->
+  <div class="carrito-count">
+    <img src="./img/carrito compras.png" id="carrito" alt="imagen carrito compra">
+    <span class="carrito-count">0</span>
+    
+  </div>
+  
+  <!-- barra navegacion -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Inicio</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Accesorios</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Cascos</a></li>
+                <li><a class="dropdown-item" href="#">Trajes de protección</a></li>
+                <li><a class="dropdown-item" href="#">Guantes</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Lubricantes</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Repuestos</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Originales</a></li>
+                <li><a class="dropdown-item" href="#">Genéricos</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Contáctenos</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">3014525845 WhatsApp</a></li>
+                <li><a class="dropdown-item" href="#">(604) 2335289 Fijo</a></li>
+                <li><a class="dropdown-item" href="#">eldesvare@gmail.com</a></li>
+              </ul>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- TABLA CARRITO -->
+  <section class="container_tabla">
+    <table id="lista_carrito" class="table">
+      <thead>
+        <tr>
+          <th>Imagen</th>
+          <th>Nombre</th>
+          <th>Preciound</th>
+          <th>Cantidad</th>
+          <th>valtotalprod</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- Carrusel -->
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./img/moto-deportiva.jpg" class="d-block w-100" alt="Moto deportiva">
+      </div>
+      <div class="carousel-item">
+        <img src="./img/casco.jpg" class="d-block w-100" alt="Casco">
+      </div>
+      <div class="carousel-item">
+        <img src="./img/seleccionando.jpeg" class="d-block w-100" alt="Seleccionando">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- cards -->
+  <section class="container_tarjetas">
+    <div class="tarjetas">
+
+      <div class="col-6 col-md-3 mb-4">
+        <div class="card h-100">
+          <img src="./img/Capturakitarrastre.PNG" class="card-img-top">
+          <div class="card-body">
+            <h5>KIT DE ARRASTRE</h5>
+            <p>Kit original - $180000</p>
+            <a href="#" class="btn btn-primary agregar-carrito"
+            data-nombre="Kit de arrastre original"
+            data-precio="180000"
+            data-imagen="./img/Capturakitarrastre.PNG">AGREGAR COMPRA</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4">
+        <div class="card h-100">
+          <img src="./img/llantas.PNG" class="card-img-top">
+          <div class="card-body">
+            <h5>LLANTAS</h5>
+            <p>Pirelli Sport Demon - $350000</p>
+            <a href="#" class="btn btn-primary agregar-carrito"
+            data-nombre="Llanta Pirelli Sport Demon"
+            data-precio="350000"
+            data-imagen="./img/llantas.PNG">AGREGAR COMPRA</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 mb-4">
+        <div class="card h-100">
+          <img src="./img/accesorios.PNG" class="card-img-top">
+          <div class="card-body">
+            <h5>ACCESORIOS</h5>
+            <p>Chaqueta impermeable - $210000</p>
+            <a href="#" class="btn btn-primary agregar-carrito"
+            data-nombre="Chaqueta impermeable y reflectiva"
+            data-precio="210000"
+            data-imagen="./img/accesorios.PNG"
+            >AGREGAR COMPRA</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="final">
+    ELDESVARE@gmail.com
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/index.js"></script>
+</body>
+</html>
